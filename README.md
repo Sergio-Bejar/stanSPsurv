@@ -23,7 +23,7 @@ susceptible units survive before the event occurs.
 
 `stanSPsurv` fits Bayesian split-population (cure) survival models
 using [Stan](https://mc-stan.org) via `cmdstanr`. It builds on [`BayesSPsurv`](https://github.com/Sergio-Bejar/BayesSPsurv)
-(Bolte et al., 2021), but, by replacing the hand-coded MCMC sampler (slice
+(Bolte et al., 2021), but, replaces the hand-coded MCMC sampler (slice
 sampling and Metropolis-Hastings in C++) with Stan's Hamiltonian Monte
 Carlo (HMC). This has two advantages. First, HMC explores
 the posterior more efficiently than component-wise slice sampling,
